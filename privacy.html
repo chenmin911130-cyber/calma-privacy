@@ -8,103 +8,42 @@
 </head>
 <body>
 <main>
-<p><a href="./">Calma</a> · <a href="support.html">支持 / Support</a> · <a href="#en">English</a></p>
-
+<p><a href="./">Calma</a> · <a href="support.html">支持 / Support</a> · <a href="#en">English</a></p><p class="muted">新网站 / New site: <a href="https://calma-guides.pages.dev/">calma-guides.pages.dev</a></p>
 <h1>Calma 隐私政策</h1>
-<p class="muted">适用版本：Calma 1.7 及以后 · 最近更新：2026 年 12 月 13 日 · 运营者：Min Chen（个人开发者，新西兰）</p>
-
+<p class="muted">适用版本：Calma 2.0 及以后 · 最近更新：2026 年 12 月 31 日 · 发布者：Calma 开发者</p>
 <h2>一句话概括</h2>
-<p><strong>Calma 不收集、不上传你的数据。</strong>你的健康数据只在你的 iPhone 和 Apple Watch 上读取和计算。App 没有账号系统，不联网，不使用 AI，没有广告，也没有任何分析或追踪工具。</p>
-
+<p><strong>Calma 不收集、不上传你的数据。</strong>你的健康数据只在你的 iPhone 和 Apple Watch 上读取和计算。App 没有账号系统，不会把你的数据发送给开发者或任何服务器，也没有广告、分析或追踪工具。</p>
 <h2>1. App 读取哪些数据</h2>
 <p>只有在你于系统弹窗中授权后，Calma 才会通过 Apple「健康」(HealthKit) 读取：心率、心率变异性、静息心率、步行心率均值、心率恢复、最大摄氧量、呼吸频率、血氧、步数、活动能量、锻炼时间、日照时间、血糖、体重、身高、血压、睡眠、夜间腕温、心理状态、Apple 心电图记录（仅读取 Apple 给出的分类和平均心率）、Apple 记录的不规则心律/高心率/低心率/心肺适能事件，以及体能训练记录。你可以随时在「设置 › 健康 › 数据访问与设备 › Calma」中逐项关闭。</p>
 <p>Calma 只会向「健康」写入两类数据：你主动记录的心理状态，以及你手动录入的血压读数。</p>
 <p>Calma 不读取临床健康记录。</p>
-
 <h2>2. 数据如何处理</h2>
-<ul>
-<li><strong>全部在设备上处理。</strong>恢复指数、压力、睡眠评分、晨间简报等都由 App 内固定规则在本机计算。</li>
-<li><strong>不联网。</strong>App 内没有发送数据的网络代码，也不接入任何第三方 SDK。</li>
-<li><strong>不使用 AI。</strong>当前版本不使用任何 AI 或云端模型，也不向任何 AI 服务提供数据。</li>
-<li><strong>不收集、不出售、不共享。</strong>我们没有服务器，也看不到你的任何数据，因此不会向广告商、数据经纪人或其他第三方提供数据。不用于追踪，不用于广告。</li>
-<li><strong>iPhone 与 Apple Watch 之间</strong>，App 通过 Apple 的 WatchConnectivity 和同一设备组内的共享容器同步摘要，数据不经过我们的服务。</li>
-</ul>
-
+<p><strong>全部在设备上处理。</strong>恢复、压力、睡眠评分和晨间简报都在 App 内于本机计算。</p>
+<p><strong>可选的设备端智能功能。</strong>在支持的 iPhone 上（iOS 26 或以后），你可以开启可选功能，用平常的话询问自己的数据并生成摘要。这些功能使用 iOS 内置的设备端智能，在你的 iPhone 上运行，你的健康数据不会因此发送给开发者或任何云端服务。你可以随时关闭，关闭后 Calma 使用按规则生成的摘要。较早的 iOS 版本不提供这些功能。</p>
+<p><strong>不通过网络共享你的数据。</strong>App 不会把你的健康数据发送给开发者，也不包含任何第三方 SDK。</p>
+<p><strong>不收集、不出售、不共享。</strong>我们没有服务器，也看不到你的数据，因此不会向广告商、数据经纪商或其他第三方提供数据。不用于追踪，不用于广告。</p>
+<p>iPhone 与 Apple Watch 之间，App 通过 Apple 的 WatchConnectivity 和你自己设备上的共享容器同步摘要，数据不经过我们的任何服务。</p>
 <h2>3. 保存在本机的内容</h2>
 <p>为显示趋势和记录，Calma 会在本机保存由健康数据计算出的派生结果，以及你自己填写的标注、用药记录、手动录入的血压、设置和通知时间。这些内容保存在 App 沙盒内，并被设置为不包含在设备备份中。你可以在 App 内「我的 › 隐私与数据」清除本机派生数据；删除 App 会移除全部本机数据。「健康」App 里的原始数据不会因此被删除，需在「健康」App 中管理。</p>
-
-<p><strong>个人资料和头像（1.9.3 起）。</strong>你在「我的 › 编辑个人资料」里填写的名字、称呼、身高、体重等只保存在本机，用于在 App 内显示和打招呼。头像通过 iOS 系统照片选择器选取：Calma 不需要也不申请相册权限，只能拿到你选中的那一张照片；照片在本机裁剪和压缩，并去掉拍摄位置等元数据后保存在本机。为了换机后不丢头像，头像文件会随 iPhone 的 iCloud 备份一起保存（由 Apple 处理，我们看不到）；健康数据和派生结果仍不进入备份。你可以随时移除头像，「清除本机数据」也会一并删除头像。</p>
-
+<p><strong>个人资料和头像。</strong>你在「我的 › 编辑个人资料」里填写的名字、称呼、身高、体重等只保存在本机，用于在 App 内显示和打招呼。头像通过 iOS 系统照片选择器选取：Calma 不需要也不申请相册权限，只能拿到你选中的那一张照片；照片在本机裁剪和压缩，并去掉拍摄位置等元数据后保存在本机。为了换机后不丢头像，头像文件会随 iPhone 的 iCloud 备份一起保存（由 Apple 处理，我们看不到）；健康数据和派生结果仍不进入备份。你可以随时移除头像，「清除本机数据」也会一并删除头像。</p>
 <h2>4. 导出</h2>
-<p>只有当你点击「导出」或「分享」时，Calma 才会生成 PDF / CSV（或刷新诊断文本），并通过 iOS 系统分享面板交给你选择的 App 或联系人。文件一旦离开 Calma，由你所选择的接收方负责处理；我们不会收到这些文件。</p>
-
+<p>只有当你点击「导出」或「分享」时，Calma 才会生成 PDF 或 CSV，并通过 iOS 系统分享面板交给你选择的 App 或联系人。文件一旦离开 Calma，由你所选择的接收方负责处理；我们不会收到这些文件。</p>
 <h2>5. 通知</h2>
-<p>Calma 只使用本机本地通知。晨间简报通知的锁屏文字固定为「今天的晨间简报已就绪」，不包含任何健康数值。你可以在 App 内或系统设置中关闭通知。</p>
-
+<p>Calma 只使用本机通知。晨间简报通知的锁屏文字是固定的，不包含任何健康数值。你可以在 App 内或系统设置中关闭通知。</p>
 <h2>6. 不是医疗器械，也不提供医疗建议</h2>
-<p>Calma 提供的指数和文字仅用于一般健康管理和自我了解，不构成医疗建议、诊断或治疗，也不能替代医生。心电图分类来自 Apple「心电图」App，Calma 不做判读；血压来自你手动记录或「健康」中已有的数据。如有健康疑问请咨询医生；紧急情况请拨打 111（新西兰）。</p>
-
+<p>Calma 提供的指数和文字仅用于一般健康管理和自我了解，不构成医疗建议、诊断或治疗，也不能替代医生。心电图分类来自 Apple「心电图」App，Calma 不做判读；血压来自你手动记录或「健康」中已有的数据。如有健康疑问请咨询医生；紧急情况请联系当地急救电话。</p>
 <h2>7. 儿童</h2>
 <p>Calma 面向成年人，不是为儿童设计的。</p>
-
 <h2>8. 你的权利</h2>
 <p>因为我们不收集或保存你的数据，没有可供我们查阅、更正或删除的个人信息。你可以随时在系统设置中撤销健康权限、在 App 内清除本机数据或删除 App。</p>
-
-<h2>9. 政策变更</h2>
+<h2>9. 本网站</h2>
+<p>本网站不使用 Cookie 或广告追踪工具。</p>
+<h2>10. 政策变更</h2>
 <p>如果以后功能变化涉及数据处理方式，我们会先更新本页并标明日期。</p>
-
-<h2>10. 联系我们</h2>
-<p>隐私问题或支持请求：<a href="mailto:Chenmin911130@gmail.com">Chenmin911130@gmail.com</a> · <a href="support.html">支持页</a></p>
-
+<h2>11. 联系我们</h2>
+<p>隐私问题或支持请求：见<a href="support.html">支持页</a>。</p>
 <hr>
-
-<section id="en" lang="en">
-<h1>Calma Privacy Policy</h1>
-<p class="muted">Applies to Calma 1.7 and later · Last updated: 13 December 2026 · Operator: Min Chen (individual developer, New Zealand)</p>
-
-<h2>In short</h2>
-<p><strong>Calma does not collect or upload your data.</strong> Your health data is read and processed only on your iPhone and Apple Watch. The app has no account system, does not connect to the internet, does not use AI, and contains no ads, analytics or tracking.</p>
-
-<h2>1. What the app reads</h2>
-<p>Only after you grant permission in the system prompt, Calma reads from Apple Health (HealthKit): heart rate, heart rate variability, resting heart rate, walking heart rate average, heart rate recovery, VO2 max, respiratory rate, blood oxygen, step count, active energy, exercise time, time in daylight, blood glucose, body mass, height, blood pressure, sleep, sleeping wrist temperature, state of mind, Apple ECG records (only the classification and average heart rate that Apple provides), Apple-recorded irregular rhythm / high / low heart rate / low cardio fitness events, and workouts. You can turn each one off at any time in Settings › Health › Data Access &amp; Devices › Calma.</p>
-<p>Calma writes only two kinds of data to Health: the state of mind you choose to log, and blood pressure readings you enter manually.</p>
-<p>Calma does not read Clinical Health Records.</p>
-
-<h2>2. How data is processed</h2>
-<ul>
-<li><strong>Everything happens on your device.</strong> Recovery, stress, sleep scores and the morning brief are computed locally by fixed rules inside the app.</li>
-<li><strong>No network.</strong> The app contains no code that sends data over a network and no third-party SDKs.</li>
-<li><strong>No AI.</strong> This version uses no AI or cloud model and sends no data to any AI service.</li>
-<li><strong>No collection, sale or sharing.</strong> We run no servers and cannot see your data, so nothing is provided to advertisers, data brokers or other third parties. No tracking and no advertising.</li>
-<li><strong>Between iPhone and Apple Watch</strong>, the app syncs summaries using Apple's WatchConnectivity and a shared container on the same devices; the data does not pass through any service of ours.</li>
-</ul>
-
-<h2>3. What is stored on your device</h2>
-<p>To show trends and history, Calma stores derived results computed from your health data, plus the notes, medication records, manually entered blood pressure, settings and notification time you provide. They are kept inside the app's sandbox and are marked as excluded from device backups. You can clear the derived data in the app under Profile › Privacy &amp; Data; deleting the app removes all local data. Your original data in the Health app is not deleted by this and is managed in Health.</p>
-
-<p><strong>Profile and photo (from 1.9.3).</strong> The name, greeting name, height, weight and similar details you enter under Profile › Edit profile stay on your device and are used only to display them and greet you in the app. Your profile photo is chosen with the iOS system photo picker: Calma does not need or request photo-library permission and receives only the one photo you pick. The photo is cropped and resized on your device, with location and other metadata removed, and saved on your device. So that it survives a new phone, the photo file is included in your iPhone's iCloud backup (handled by Apple; we cannot see it); health data and derived results are still excluded from backups. You can remove the photo at any time, and clearing local data also deletes it.</p>
-
-<h2>4. Export</h2>
-<p>Only when you tap Export or Share does Calma create a PDF / CSV (or refresh diagnostics text) and hand it to the iOS share sheet so you can choose where it goes. Once a file leaves Calma, the recipient you chose is responsible for it. We never receive these files.</p>
-
-<h2>5. Notifications</h2>
-<p>Calma uses local notifications only. The lock-screen text of the morning brief notification is fixed ("Your morning brief is ready today") and contains no health values. You can turn notifications off in the app or in system Settings.</p>
-
-<h2>6. Not a medical device and no medical advice</h2>
-<p>The scores and text in Calma are for general wellness and self-awareness only. They are not medical advice, diagnosis or treatment and do not replace a doctor. ECG classifications come from Apple's ECG app and Calma does not interpret them; blood pressure comes from your manual entries or data already in Health. If you have health concerns, consult a doctor; in an emergency call 111 (New Zealand).</p>
-
-<h2>7. Children</h2>
-<p>Calma is intended for adults and is not designed for children.</p>
-
-<h2>8. Your rights</h2>
-<p>Because we do not collect or hold your data, there is no personal information for us to access, correct or delete. You can revoke Health permissions in system Settings, clear local data in the app, or delete the app at any time.</p>
-
-<h2>9. Changes</h2>
-<p>If a future feature changes how data is handled, we will update this page and its date first.</p>
-
-<h2>10. Contact</h2>
-<p>Privacy questions or support: <a href="mailto:Chenmin911130@gmail.com">Chenmin911130@gmail.com</a> · <a href="support.html">Support page</a></p>
-</section>
+<section id="en" lang="en"><div class="wrap"><h1>Calma Privacy Policy</h1><p class="meta">Applies to Calma 2.0 and later · Last updated: 31 December 2026 · Published by the developer of Calma</p><h2>In short</h2><p>Calma does not collect or upload your data. Your health data is read and processed only on your iPhone and Apple Watch. The app has no account system, does not send your data to the developer or to any server, and contains no ads, analytics or tracking.</p><h2>1. What the app reads</h2><p>Only after you grant permission in the system prompt, Calma reads from Apple Health (HealthKit): heart rate, heart rate variability, resting heart rate, walking heart rate average, heart rate recovery, VO2 max, respiratory rate, blood oxygen, step count, active energy, exercise time, time in daylight, blood glucose, body mass, height, blood pressure, sleep, sleeping wrist temperature, state of mind, Apple ECG records (only the classification and average heart rate that Apple provides), Apple-recorded irregular rhythm, high or low heart rate and low cardio fitness events, and workouts. You can turn each one off at any time in Settings › Health › Data Access &amp; Devices › Calma.</p><p>Calma writes only two kinds of data to Health: the state of mind you choose to log, and blood pressure readings you enter manually.</p><p>Calma does not read Clinical Health Records.</p><h2>2. How data is processed</h2><p><strong>Everything happens on your device.</strong> Recovery, stress, sleep scores and the morning brief are computed locally inside the app.</p><p><strong>Optional on-device intelligence.</strong> On iPhones that support it (iOS 26 or later), you can turn on optional features that answer plain questions about your own data and write summaries. These features use the on-device intelligence built into iOS. They run on your iPhone, and your health data is not sent to the developer or to any cloud service for them. You can switch them off at any time, and Calma then uses its rule-based summaries. On earlier iOS versions these features are not available.</p><p><strong>No network sharing of your data.</strong> The app does not send your health data to the developer, and it includes no third-party SDKs.</p><p><strong>No collection, sale or sharing.</strong> We run no servers and cannot see your data, so nothing is provided to advertisers, data brokers or other third parties. No tracking and no advertising.</p><p>Between iPhone and Apple Watch, the app syncs summaries using Apple's WatchConnectivity and a shared container on your own devices; the data does not pass through any service of ours.</p><h2>3. What is stored on your device</h2><p>To show trends and history, Calma stores derived results computed from your health data, plus the notes, medication records, manually entered blood pressure, settings and notification time you provide. They are kept inside the app's sandbox and are marked as excluded from device backups. You can clear the derived data in the app under Profile › Privacy &amp; Data; deleting the app removes all local data. Your original data in the Health app is not deleted by this and is managed in Health.</p><p><strong>Profile and photo.</strong> The name, greeting name, height, weight and similar details you enter under Profile › Edit profile stay on your device and are used only to display them and greet you in the app. Your profile photo is chosen with the iOS system photo picker: Calma does not need or request photo-library permission and receives only the one photo you pick. The photo is cropped and resized on your device, with location and other metadata removed, and saved on your device. So that it survives a new phone, the photo file is included in your iPhone's iCloud backup (handled by Apple; we cannot see it); health data and derived results are still excluded from backups. You can remove the photo at any time, and clearing local data also deletes it.</p><h2>4. Export</h2><p>Only when you tap Export or Share does Calma create a PDF or CSV and hand it to the iOS share sheet so you can choose where it goes. Once a file leaves Calma, the recipient you chose is responsible for it. We never receive these files.</p><h2>5. Notifications</h2><p>Calma uses local notifications only. The lock-screen text of the morning brief notification is fixed ("Your morning brief is ready today") and contains no health values. You can turn notifications off in the app or in system Settings.</p><h2>6. Not a medical device and no medical advice</h2><p>The scores and text in Calma are for general wellness and self-awareness only. They are not medical advice, diagnosis or treatment and do not replace a doctor. ECG classifications come from Apple's ECG app and Calma does not interpret them; blood pressure comes from your manual entries or data already in Health. If you have health concerns, consult a doctor; in an emergency, contact your local emergency number.</p><h2>7. Children</h2><p>Calma is intended for adults and is not designed for children.</p><h2>8. Your rights</h2><p>Because we do not collect or hold your data, there is no personal information for us to access, correct or delete. You can revoke Health permissions in system Settings, clear local data in the app, or delete the app at any time.</p><h2>9. This website</h2><p>This website does not use cookies or advertising trackers. If privacy-friendly, cookieless visit statistics are enabled, they count page visits only and do not identify you.</p><h2>10. Changes</h2><p>If a future feature changes how data is handled, we will update this page and its date first.</p><h2>11. Contact</h2><p>Privacy questions or support requests: see the <a href="support.html">Support page</a>.</p></div></section>
 </main>
 </body>
 </html>
